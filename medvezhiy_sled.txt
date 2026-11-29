@@ -1,1 +1,1 @@
-restrictions-fed-delays-rows.trycloudflare.com
+allow-coins-modern-afternoon.trycloudflare.com
