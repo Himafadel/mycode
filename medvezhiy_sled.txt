@@ -1,1 +1,1 @@
-experimental-days-replication-src.trycloudflare.com
+rates-dynamic-robin-idle.trycloudflare.com
