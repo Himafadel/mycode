@@ -1,1 +1,1 @@
-rates-dynamic-robin-idle.trycloudflare.com
+occasionally-polls-winds-particles.trycloudflare.com
