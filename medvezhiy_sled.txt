@@ -1,1 +1,1 @@
-location-filters-livecam-ambassador.trycloudflare.com
+speed-deny-rely-county.trycloudflare.com
