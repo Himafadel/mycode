@@ -1,1 +1,1 @@
-sides-somerset-mountain-super.trycloudflare.com
+location-filters-livecam-ambassador.trycloudflare.com
