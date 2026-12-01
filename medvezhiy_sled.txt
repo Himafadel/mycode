@@ -1,1 +1,1 @@
-buffalo-signing-retained-herald.trycloudflare.com
+api.trycloudflare.com
