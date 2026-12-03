@@ -1,1 +1,1 @@
-requires-enable-supplement-effectiveness.trycloudflare.com
+scenarios-float-sms-ridge.trycloudflare.com
