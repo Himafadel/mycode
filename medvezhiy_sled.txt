@@ -1,1 +1,1 @@
-inc-practice-physicians-junior.trycloudflare.com
+api.trycloudflare.com
