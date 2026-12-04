@@ -1,1 +1,1 @@
-chips-fell-non-sale.trycloudflare.com
+static-distributions-speaker-adapter.trycloudflare.com
