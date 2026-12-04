@@ -1,1 +1,1 @@
-instrumentation-satin-inclusive-rest.trycloudflare.com
+allowed-istanbul-gilbert-recently.trycloudflare.com
