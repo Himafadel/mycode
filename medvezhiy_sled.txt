@@ -1,1 +1,1 @@
-allowed-istanbul-gilbert-recently.trycloudflare.com
+control-formats-daily-platform.trycloudflare.com
