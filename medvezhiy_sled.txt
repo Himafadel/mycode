@@ -1,1 +1,1 @@
-input-affected-universities-workers.trycloudflare.com
+configuration-summer-nor-states.trycloudflare.com
