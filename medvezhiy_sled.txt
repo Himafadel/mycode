@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 sensor-shaft-bunny-much.trycloudflare.com
-=======
-starting-hostels-april-cambridge.trycloudflare.com
->>>>>>> Stashed changes
