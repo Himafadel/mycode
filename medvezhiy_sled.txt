@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 stamp-self-kenny-applicable.trycloudflare.com
-=======
-vic-unfortunately-hamilton-flip.trycloudflare.com
->>>>>>> Stashed changes
