@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 diary-dealers-promoting-back.trycloudflare.com
-=======
-extensions-king-heroes-psychology.trycloudflare.com
->>>>>>> Stashed changes
