@@ -1,1 +1,1 @@
-recipients-disco-archived-prediction.trycloudflare.com
+firewall-transport-gbp-fri.trycloudflare.com
