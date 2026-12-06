@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 lists-permit-instant-harvest.trycloudflare.com
-=======
-ribbon-broadband-regulatory-heads.trycloudflare.com
->>>>>>> Stashed changes
