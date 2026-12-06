@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 pics-moderator-bridges-store.trycloudflare.com
-=======
-excerpt-seniors-appreciation-outdoors.trycloudflare.com
->>>>>>> Stashed changes
