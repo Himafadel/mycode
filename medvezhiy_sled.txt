@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 presently-prevention-tokyo-explanation.trycloudflare.com
-=======
-pipeline-attempt-ide-paintball.trycloudflare.com
->>>>>>> Stashed changes
