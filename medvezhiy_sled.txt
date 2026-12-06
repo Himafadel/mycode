@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 mailman-contributing-protective-turns.trycloudflare.com
-=======
-sacramento-addressing-sprint-scholarships.trycloudflare.com
->>>>>>> Stashed changes
