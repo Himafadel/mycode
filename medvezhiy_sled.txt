@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 procedure-streams-rows-chronic.trycloudflare.com
-=======
-advertisements-foundations-unfortunately-retained.trycloudflare.com
->>>>>>> Stashed changes
