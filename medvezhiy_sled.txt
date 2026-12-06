@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 bool-ambient-nashville-jamie.trycloudflare.com
-=======
-isa-fifty-plains-density.trycloudflare.com
->>>>>>> Stashed changes
