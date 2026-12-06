@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-goals-edmonton-hearings-adjustable.trycloudflare.com
-=======
-magnetic-candidates-deck-myth.trycloudflare.com
->>>>>>> Stashed changes
+english-exists-ended-ship.trycloudflare.com
