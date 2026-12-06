@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 mobiles-tea-atlas-leonard.trycloudflare.com
-=======
-mind-alternatively-terms-doubt.trycloudflare.com
->>>>>>> Stashed changes
