@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 counties-estimated-application-journey.trycloudflare.com
-=======
-night-rom-supervision-interpretation.trycloudflare.com
->>>>>>> Stashed changes
