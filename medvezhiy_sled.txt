@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 recommends-transcript-merchandise-off.trycloudflare.com
-=======
-controllers-font-term-earn.trycloudflare.com
->>>>>>> Stashed changes
