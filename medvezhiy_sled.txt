@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 platforms-properties-kills-rand.trycloudflare.com
-=======
-safer-completed-sporting-transcript.trycloudflare.com
->>>>>>> Stashed changes
