@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 tmp-cayman-sensitive-checklist.trycloudflare.com
-=======
-fine-summit-lat-wednesday.trycloudflare.com
->>>>>>> Stashed changes
