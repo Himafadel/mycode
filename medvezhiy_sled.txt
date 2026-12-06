@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 engineers-montreal-potentially-gorgeous.trycloudflare.com
-=======
-emperor-follow-decision-brings.trycloudflare.com
->>>>>>> Stashed changes
