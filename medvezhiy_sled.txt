@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 tracker-receipt-keyboard-processors.trycloudflare.com
-=======
-always-cabinet-forge-everyday.trycloudflare.com
->>>>>>> Stashed changes
