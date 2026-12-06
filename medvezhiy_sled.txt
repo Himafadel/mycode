@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 easier-indices-efforts-advisor.trycloudflare.com
-=======
-tube-suited-exchange-cave.trycloudflare.com
->>>>>>> Stashed changes
