@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 labels-eliminate-continent-cleaning.trycloudflare.com
-=======
-shoe-leo-york-admissions.trycloudflare.com
->>>>>>> Stashed changes
