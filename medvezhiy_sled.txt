@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 lodge-tales-economics-extent.trycloudflare.com
-=======
-electricity-drive-instrument-transmitted.trycloudflare.com
->>>>>>> Stashed changes
