@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 webmasters-upper-assigned-reaches.trycloudflare.com
-=======
-childrens-rhode-children-quarterly.trycloudflare.com
->>>>>>> Stashed changes
