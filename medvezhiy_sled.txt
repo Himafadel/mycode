@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 holidays-tariff-planes-copyright.trycloudflare.com
+=======
+pull-chocolate-sharon-collecting.trycloudflare.com
+>>>>>>> Stashed changes
