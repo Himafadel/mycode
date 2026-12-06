@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 prayers-pharmacy-sets-ordering.trycloudflare.com
-=======
-replies-marks-smallest-lauren.trycloudflare.com
->>>>>>> Stashed changes
