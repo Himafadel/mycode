@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 music-transform-tulsa-yrs.trycloudflare.com
-=======
-newton-firms-accessing-defines.trycloudflare.com
->>>>>>> Stashed changes
