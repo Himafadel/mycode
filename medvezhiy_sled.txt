@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 disciplines-ownership-gaps-july.trycloudflare.com
-=======
-rolled-holding-bond-whats.trycloudflare.com
->>>>>>> Stashed changes
