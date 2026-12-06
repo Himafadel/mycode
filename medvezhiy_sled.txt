@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 halo-cookbook-sterling-jobs.trycloudflare.com
+=======
+calvin-wellness-heated-replacement.trycloudflare.com
+>>>>>>> Stashed changes
