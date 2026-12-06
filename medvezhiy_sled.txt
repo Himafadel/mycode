@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 sensor-fireplace-estimates-marc.trycloudflare.com
-=======
-threatened-forums-michelle-parker.trycloudflare.com
->>>>>>> Stashed changes
