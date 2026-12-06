@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 reservation-paintings-bras-benefits.trycloudflare.com
-=======
-terrain-hollow-intense-desert.trycloudflare.com
->>>>>>> Stashed changes
