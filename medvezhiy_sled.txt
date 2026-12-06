@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 test-stationery-cord-arm.trycloudflare.com
-=======
-valuable-percentage-deal-expect.trycloudflare.com
->>>>>>> Stashed changes
