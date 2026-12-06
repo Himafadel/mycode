@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 between-sec-edges-game.trycloudflare.com
-=======
-milwaukee-martin-citizen-organization.trycloudflare.com
->>>>>>> Stashed changes
