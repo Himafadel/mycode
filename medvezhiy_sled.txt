@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 joseph-based-manufacturers-meetup.trycloudflare.com
-=======
-api-utils-thread-mailto.trycloudflare.com
->>>>>>> Stashed changes
