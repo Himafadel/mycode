@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 pos-split-zip-pointing.trycloudflare.com
-=======
-slideshow-delete-pocket-theology.trycloudflare.com
->>>>>>> Stashed changes
