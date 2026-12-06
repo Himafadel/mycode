@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 cgi-mambo-cartoon-stuart.trycloudflare.com
-=======
-posted-induction-taxes-choices.trycloudflare.com
->>>>>>> Stashed changes
