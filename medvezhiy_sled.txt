@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 conversations-creature-synthetic-must.trycloudflare.com
-=======
-exec-graduate-associations-indiana.trycloudflare.com
->>>>>>> Stashed changes
