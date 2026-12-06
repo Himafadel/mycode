@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 adaptor-prescription-basement-indicates.trycloudflare.com
-=======
-entertainment-cornell-use-firefox.trycloudflare.com
->>>>>>> Stashed changes
