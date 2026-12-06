@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 developers-allen-divide-immunology.trycloudflare.com
-=======
-tags-progressive-thickness-pages.trycloudflare.com
->>>>>>> Stashed changes
