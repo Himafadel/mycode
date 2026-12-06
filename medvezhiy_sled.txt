@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 activation-fourth-fold-worlds.trycloudflare.com
-=======
-constraint-earl-poor-surgeons.trycloudflare.com
->>>>>>> Stashed changes
