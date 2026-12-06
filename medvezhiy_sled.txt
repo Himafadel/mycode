@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 scoring-receptors-invalid-november.trycloudflare.com
-=======
-warehouse-modelling-concerning-subtle.trycloudflare.com
->>>>>>> Stashed changes
