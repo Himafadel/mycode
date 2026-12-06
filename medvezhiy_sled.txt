@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 daughter-contributor-enhance-gordon.trycloudflare.com
-=======
-connections-mandatory-downloaded-international.trycloudflare.com
->>>>>>> Stashed changes
