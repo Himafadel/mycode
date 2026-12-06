@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 david-scott-jenny-thomas.trycloudflare.com
-=======
-stored-total-train-wish.trycloudflare.com
->>>>>>> Stashed changes
