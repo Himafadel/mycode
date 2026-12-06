@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 quiz-favorites-sponsorship-reading.trycloudflare.com
-=======
-differ-duke-sentence-pubs.trycloudflare.com
->>>>>>> Stashed changes
