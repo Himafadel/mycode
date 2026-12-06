@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 arthur-pole-conditional-imports.trycloudflare.com
-=======
-interview-pointer-board-pros.trycloudflare.com
->>>>>>> Stashed changes
