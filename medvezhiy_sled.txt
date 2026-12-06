@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 fda-solo-fur-result.trycloudflare.com
-=======
-summary-delicious-movie-unit.trycloudflare.com
->>>>>>> Stashed changes
