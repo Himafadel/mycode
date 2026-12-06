@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 tones-polished-calcium-initiative.trycloudflare.com
-=======
-absorption-stuff-screen-compliance.trycloudflare.com
->>>>>>> Stashed changes
