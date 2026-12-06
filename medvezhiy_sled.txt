@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 wait-equipment-sunshine-farmers.trycloudflare.com
-=======
-veteran-excerpt-signatures-reviewer.trycloudflare.com
->>>>>>> Stashed changes
