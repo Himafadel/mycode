@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 inn-unsigned-physical-occupation.trycloudflare.com
-=======
-developers-prohibited-guys-willing.trycloudflare.com
->>>>>>> Stashed changes
