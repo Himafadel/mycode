@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 out-finds-gras-journalism.trycloudflare.com
-=======
-popularity-namespace-gossip-votes.trycloudflare.com
->>>>>>> Stashed changes
