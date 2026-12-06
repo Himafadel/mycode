@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 epson-kay-reserves-aka.trycloudflare.com
-=======
-dont-guarantee-challenge-runtime.trycloudflare.com
->>>>>>> Stashed changes
