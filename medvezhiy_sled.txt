@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 thumb-makeup-westminster-midi.trycloudflare.com
-=======
-urgent-response-barely-ppc.trycloudflare.com
->>>>>>> Stashed changes
