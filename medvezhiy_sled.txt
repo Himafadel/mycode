@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 doe-constitutional-flying-apply.trycloudflare.com
-=======
-releases-they-consolidated-checklist.trycloudflare.com
->>>>>>> Stashed changes
