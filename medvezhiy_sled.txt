@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 larger-washing-lcd-pathology.trycloudflare.com
-=======
-gives-tone-enrollment-vids.trycloudflare.com
->>>>>>> Stashed changes
