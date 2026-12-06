@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 ranch-odds-clothes-aruba.trycloudflare.com
-=======
-bikes-beings-elderly-liability.trycloudflare.com
->>>>>>> Stashed changes
