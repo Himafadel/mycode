@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 cars-understanding-counter-stating.trycloudflare.com
-=======
-painted-connect-replace-aged.trycloudflare.com
->>>>>>> Stashed changes
