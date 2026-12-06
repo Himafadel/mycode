@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 script-jan-spiritual-zinc.trycloudflare.com
-=======
-techrepublic-disturbed-pharmacies-tennessee.trycloudflare.com
->>>>>>> Stashed changes
