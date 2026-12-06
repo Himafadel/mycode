@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 thru-ratings-speaking-volleyball.trycloudflare.com
-=======
-cpu-careers-tigers-instances.trycloudflare.com
->>>>>>> Stashed changes
