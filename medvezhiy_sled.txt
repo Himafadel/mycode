@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 keeping-falling-black-nvidia.trycloudflare.com
-=======
-fifth-successfully-tutorial-joins.trycloudflare.com
->>>>>>> Stashed changes
