@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 install-specified-types-buttons.trycloudflare.com
-=======
-harvey-downloadable-victorian-clan.trycloudflare.com
->>>>>>> Stashed changes
