@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 plots-tribe-killing-semiconductor.trycloudflare.com
-=======
-deployment-pattern-valves-spirits.trycloudflare.com
->>>>>>> Stashed changes
