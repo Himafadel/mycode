@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 manner-api-cafe-cayman.trycloudflare.com
-=======
-substitute-comparable-ddr-cord.trycloudflare.com
->>>>>>> Stashed changes
