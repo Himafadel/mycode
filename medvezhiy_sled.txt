@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 exam-feature-blessed-anti.trycloudflare.com
-=======
-playstation-toddler-arrow-keith.trycloudflare.com
->>>>>>> Stashed changes
