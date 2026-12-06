@@ -1,1 +1,1 @@
-firefox-herbs-graph-cpu.trycloudflare.com
+measurements-acquisition-dear-contributed.trycloudflare.com
