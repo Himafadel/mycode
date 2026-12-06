@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 past-steam-survival-yang.trycloudflare.com
-=======
-obtain-stereo-syndicate-artistic.trycloudflare.com
->>>>>>> Stashed changes
