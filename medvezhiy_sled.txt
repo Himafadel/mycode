@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 scanners-lang-networking-massachusetts.trycloudflare.com
-=======
-calculate-waiver-surgeons-pop.trycloudflare.com
->>>>>>> Stashed changes
