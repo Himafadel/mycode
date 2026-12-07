@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 san-midwest-castle-electronic.trycloudflare.com
-=======
-perceived-patches-building-folding.trycloudflare.com
->>>>>>> Stashed changes
