@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 spatial-assembly-eating-pretty.trycloudflare.com
-=======
-istanbul-induced-workout-pgp.trycloudflare.com
->>>>>>> Stashed changes
