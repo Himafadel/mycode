@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 laundry-summit-core-yourself.trycloudflare.com
-=======
-experiments-elder-citizenship-throughout.trycloudflare.com
->>>>>>> Stashed changes
