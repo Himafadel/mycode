@@ -1,1 +1,1 @@
-tariff-finishing-charging-relation.trycloudflare.com
+plants-spots-flags-geo.trycloudflare.com
