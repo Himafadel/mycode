@@ -1,1 +1,1 @@
-blocks-warned-waiting-heater.trycloudflare.com
+examples-smoke-configure-statistics.trycloudflare.com
