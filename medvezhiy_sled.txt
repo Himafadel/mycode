@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 phentermine-companion-below-enable.trycloudflare.com
-=======
-easy-ict-discrete-rob.trycloudflare.com
->>>>>>> Stashed changes
