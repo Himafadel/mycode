@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 fioricet-presentations-barrier-copyright.trycloudflare.com
-=======
-purpose-visiting-penguin-tuning.trycloudflare.com
->>>>>>> Stashed changes
