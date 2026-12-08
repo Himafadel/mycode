@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 munich-production-geological-rachel.trycloudflare.com
-=======
-come-largely-catherine-developer.trycloudflare.com
->>>>>>> Stashed changes
