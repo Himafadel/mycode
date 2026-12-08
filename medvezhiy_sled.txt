@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 story-fraser-douglas-mattress.trycloudflare.com
-=======
-historical-horizon-substantial-longest.trycloudflare.com
->>>>>>> Stashed changes
