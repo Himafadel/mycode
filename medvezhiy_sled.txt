@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 spiritual-meaning-skill-joe.trycloudflare.com
-=======
-phpbb-combo-connect-reforms.trycloudflare.com
->>>>>>> Stashed changes
