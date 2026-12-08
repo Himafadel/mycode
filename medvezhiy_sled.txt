@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 ready-men-managers-pie.trycloudflare.com
-=======
-elements-stuffed-lift-spread.trycloudflare.com
->>>>>>> Stashed changes
