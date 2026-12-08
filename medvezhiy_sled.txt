@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 recreational-cart-nations-java.trycloudflare.com
-=======
-breath-egg-carries-surprise.trycloudflare.com
->>>>>>> Stashed changes
