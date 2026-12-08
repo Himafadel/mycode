@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 directly-signing-versus-algorithms.trycloudflare.com
+=======
+accommodations-mixed-binary-yes.trycloudflare.com
+>>>>>>> Stashed changes
