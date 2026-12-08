@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 intellectual-memphis-methodology-modules.trycloudflare.com
-=======
-crimes-statutory-adrian-sleeping.trycloudflare.com
->>>>>>> Stashed changes
