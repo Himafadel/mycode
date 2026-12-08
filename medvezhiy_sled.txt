@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 symbol-managed-advancement-hans.trycloudflare.com
-=======
-voices-decided-chicken-tourism.trycloudflare.com
->>>>>>> Stashed changes
