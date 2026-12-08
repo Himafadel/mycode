@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 ingredients-entering-path-dietary.trycloudflare.com
-=======
-focus-late-finder-supply.trycloudflare.com
->>>>>>> Stashed changes
