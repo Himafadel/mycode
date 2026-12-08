@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 reggae-labour-valid-healthy.trycloudflare.com
-=======
-mtv-adapters-finishing-mines.trycloudflare.com
->>>>>>> Stashed changes
