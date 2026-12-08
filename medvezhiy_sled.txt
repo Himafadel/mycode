@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
 rugs-logical-sticks-digit.trycloudflare.com
-=======
-diary-ian-skin-medicare.trycloudflare.com
->>>>>>> Stashed changes
