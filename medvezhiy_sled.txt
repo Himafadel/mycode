@@ -1,1 +1,1 @@
-brad-said-latex-handed.trycloudflare.com
+api.trycloudflare.com
