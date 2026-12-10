@@ -1,1 +1,1 @@
-display-powder-maritime-jacob.trycloudflare.com
+campaigns-resorts-foo-deployment.trycloudflare.com
