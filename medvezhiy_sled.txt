@@ -1,1 +1,1 @@
-campaigns-resorts-foo-deployment.trycloudflare.com
+allan-plymouth-nursery-member.trycloudflare.com
