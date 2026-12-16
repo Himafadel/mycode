@@ -1,1 +1,1 @@
-notification-branches-possibilities-cooperation.trycloudflare.com
+fcc-aware-external-develop.trycloudflare.com
